@@ -1,0 +1,111 @@
+
+:root {
+  --bg-claro: #ffffff;
+  --text-claro: #222222;
+  --bg-escuro: #121212;
+  --text-escuro: #f4f4f4;
+  --accent: #2b7cff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: background 0.25s, color 0.25s;
+  background: var(--bg-claro);
+  color: var(--text-claro);
+}
+
+.theme-claro {
+  background: var(--bg-claro);
+  color: var(--text-claro);
+}
+.theme-escuro {
+  background: var(--bg-escuro);
+  color: var(--text-escuro);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 18px;
+  background: #4f04b9;
+  color: #fff;
+}
+nav a {
+  color: #fff;
+  margin-right: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+
+.nav-left { display: flex; align-items: center; }
+.nav-right { display: flex; align-items: center; }
+
+.tema-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  padding: 6px 10px;
+  margin-left: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+.tema-btn:hover { background: rgba(255,255,255,0.06); }
+
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+.theme-escuro .container {
+  background: rgba(255,255,255,0.03);
+  box-shadow: none;
+}
+
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+button, .produto-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+}
+.produto-btn { background: var(--accent); margin-right: 8px; }
+
+.result-box {
+  background: rgba(0,0,0,0.04);
+  padding: 12px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+}
+
+
+.theme-escuro input[type="text"],
+.theme-escuro textarea {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--text-escuro);
+}
+.theme-escuro .tema-btn {
+  border: 1px solid rgba(255,255,255,0.12);
+}
